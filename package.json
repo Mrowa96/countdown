@@ -1,0 +1,24 @@
+{
+  "name": "countdown",
+  "version": "0.0.1",
+  "description": "",
+  "main": "main.js",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Mrowa96/countdown.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "7.3.1"
+  },
+  "dependencies": {
+    "dayjs": "1.11.19"
+  }
+}
